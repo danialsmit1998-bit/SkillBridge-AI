@@ -1,0 +1,17 @@
+fastapi
+uvicorn
+motor
+beanie
+pydantic
+pydantic-settings
+python-multipart
+python-jose[cryptography]
+passlib[bcrypt]
+openai
+pytest
+httpx
+python-dotenv
+pdftotext
+python-docx
+spacy
+sentence-transformers
